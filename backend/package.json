@@ -1,0 +1,24 @@
+{
+  "name": "ivs-chat-token-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Amazon IVS Chat token provider using AWS SDK for JavaScript v3",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-ivschat": "^3.1079.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}

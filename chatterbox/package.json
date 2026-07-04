@@ -1,0 +1,32 @@
+{
+  "name": "chatterbox",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Amazon IVS Chat tutorial frontend using React 19, TypeScript, and Vite",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:host": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "check": "npm run lint && npm run build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "amazon-ivs-chat-messaging": "^1.1.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "oxlint": "^1.71.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1"
+  }
+}
